@@ -1,0 +1,20 @@
+{
+  "name": "fiscal_calendar_helper",
+  "package": "fiscal-calendar-helper",
+  "version": "1.0.0",
+  "title": "مكتبة fiscal_calendar_helper للغة APL",
+  "description": "مكتبة fiscal_calendar_helper للغة APL. كلمات عربية للغة APL تلف حزمة fiscal_calendar_helper.",
+  "entry": "fiscal_calendar_helper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fiscal-calendar-helper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fiscal_calendar_helper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fiscal_calendar_helper"
+}
